@@ -12,9 +12,9 @@ class Config:
     TRAIN_DATA_PATH = "train.csv"
     VAL_DATA_PATH = "val.csv"
     TEST_DATA_PATH = "test.csv"
-    CHECKPOINT_DIR = "./checkpoints_mtl"
-    LOG_DIR = "./logs_mtl"
-    RESULTS_DIR = "./results_mtl"
+    CHECKPOINT_DIR = "./model"
+    LOG_DIR = "./logs"
+    RESULTS_DIR = "./results"
 
     # ============ 数据增强 ============
     AUG_PEAK_DROPOUT_PROB = 0
