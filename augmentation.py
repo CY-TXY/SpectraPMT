@@ -1,6 +1,6 @@
 
 import numpy as np
-from config_mtl import Config
+from config import Config
 
 class SpectrumAugmentor:
     def __init__(self, config=None):
