@@ -15,9 +15,9 @@ import ast
 from collections import defaultdict
 import matplotlib.pyplot as plt
 from sklearn.metrics import average_precision_score
-from config_mtl import Config
+from config import Config
 from augmentation import SpectrumAugmentor
-from training_utils_mtl import MultiTaskMetrics, ComprehensiveMetrics
+from training_utils import MultiTaskMetrics, ComprehensiveMetrics
 from sklearn.metrics import (
     roc_auc_score, accuracy_score, f1_score, matthews_corrcoef,
     balanced_accuracy_score, precision_score, recall_score,
