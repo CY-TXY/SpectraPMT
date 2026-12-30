@@ -40,22 +40,3 @@ class Config:
     NUM_WORKERS = 4
     SEED = 2026
     DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
-
-    LOG_EVERY_N_STEPS = 10
-    SAVE_TOP_K = 1
-
-    @classmethod
-    def create_dirs(cls):
-        Path(cls.CHECKPOINT_DIR).mkdir(parents=True, exist_ok=True)
-        Path(cls.LOG_DIR).mkdir(parents=True, exist_ok=True)
-        Path(cls.RESULTS_DIR).mkdir(parents=True, exist_ok=True)
-
-    @classmethod
-    def print_config(cls):
-        print("\n" + "=" * 80)
-        print(" CONFIGURATION")
-        print("=" * 80)
-        for key, value in cls.__dict__.items():
-            if not key.startswith('_') and not callable(value):
-                print(f"  {key:30s}: {value}")
-        print("=" * 80 + "\n")
